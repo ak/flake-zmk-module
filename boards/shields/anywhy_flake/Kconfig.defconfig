@@ -16,15 +16,9 @@ config ZMK_STUDIO
     default y
 
 
-if ZMK_DISPLAY
-
-config I2C
-    default y
-
-config SSD1306
-    default y
-
-endif # ZMK_DISPLAY
+# Fix
+# https://github.com/zmkfirmware/zmk/blob/main/app/boards/shields/corne/Kconfig.defconfig
+# https://www.reddit.com/r/zmk/comments/160l9ur/help_zmk_nicenano_v2_with_an_i2c_128x32_oled_oled/
 
 if LVGL
 
