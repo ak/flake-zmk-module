@@ -30,3 +30,9 @@ include:
 
   - board: xiao_ble//zmk
     shield: settings_reset
+
+  - board: xiao_ble//zmk
+    shield: anywhy_flake_dongle
+    snippet: studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_DISPLAY=n
+    artifact-name: dongle_nodisplay
