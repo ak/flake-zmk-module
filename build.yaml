@@ -32,6 +32,11 @@ include:
     shield: settings_reset
 
   - board: xiao_ble//zmk
+    shield: anywhy_flake_dongle dongle_display
+    snippet: studio-rpc-usb-uart
+    artifact-name: dongle_display
+
+  - board: xiao_ble//zmk
     shield: anywhy_flake_dongle
     snippet: studio-rpc-usb-uart
     cmake-args: -DCONFIG_ZMK_DISPLAY=n
