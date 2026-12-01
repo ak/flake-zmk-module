@@ -20,22 +20,22 @@ config ZMK_STUDIO
 # https://github.com/zmkfirmware/zmk/blob/main/app/boards/shields/corne/Kconfig.defconfig
 # https://www.reddit.com/r/zmk/comments/160l9ur/help_zmk_nicenano_v2_with_an_i2c_128x32_oled_oled/
 
-if LVGL
-
-config LV_Z_VDB_SIZE
-    default 64
-
-config LV_DPI_DEF
-    default 148
-
-config LV_Z_BITS_PER_PIXEL
-    default 1
-
-choice LV_COLOR_DEPTH
-    default LV_COLOR_DEPTH_1
-endchoice
-
-endif # LVGL
+# if LVGL
+# 
+# config LV_Z_VDB_SIZE
+#     default 64
+# 
+# config LV_DPI_DEF
+#     default 148
+# 
+# config LV_Z_BITS_PER_PIXEL
+#     default 1
+# 
+# choice LV_COLOR_DEPTH
+#     default LV_COLOR_DEPTH_1
+# endchoice
+# 
+# endif # LVGL
 
 endif
 
